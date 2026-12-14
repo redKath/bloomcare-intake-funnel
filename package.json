@@ -1,0 +1,35 @@
+{
+  "name": "bloomcare-intake-funnel",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "verify:preset": "tsx scripts/verify-preset.ts",
+    "verify:checkout": "tsx scripts/verify-checkout-schema.ts",
+    "verify:webhook": "tsx scripts/verify-webhook.ts",
+    "verify": "npm run verify:preset && npm run verify:checkout && npm run verify:webhook && npm run typecheck"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.0.1",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.54.2",
+    "stripe": "^17.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
